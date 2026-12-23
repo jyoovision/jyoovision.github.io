@@ -4,20 +4,25 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Jin Yoo</title>
-  <meta name="description" content="Jin Yoo — Spatial Intelligence, Multimodal Reasoning, and Agentic AI">
+  <meta name="description" content="Jin Yoo – Spatial Intelligence, Multimodal Reasoning, and Agentic AI">
   <style>
     body { margin: 0; background: #fff; color: #202124; font-family: system-ui, -apple-system, sans-serif; line-height: 1.7; }
-    main { max-width: 680px; margin: 0 auto; padding: clamp(40px, 10vw, 96px) 24px; }
+    main { max-width: 680px; margin: 0 auto; padding: clamp(40px, 10vw, 96px) 24px; display: flex; gap: 28px; align-items: flex-start; }
+    .profile-photo { width: 180px; aspect-ratio: 3 / 4; object-fit: cover; flex-shrink: 0; }
     h1 { font-size: 2.5rem; line-height: 1.2; margin: 0 0 20px; letter-spacing: -0.04em; }
     p { font-size: 1.05rem; margin: 0 0 18px; }
     a { color: #315b89; text-underline-offset: 3px; }
+    @media (max-width: 520px) { main { flex-direction: column; } }
   </style>
 </head>
 <body>
   <main>
-    <h1>Jin Yoo</h1>
-    <p>I am an incoming M.S. student at the UVR Lab, KAIST. My research interests include spatial intelligence, multimodal reasoning, and agentic AI, with applications in extended reality (XR).</p>
-    <p><a href="https://github.com/jyoovision">GitHub</a></p>
+    <img class="profile-photo" src="profile.jpg" alt="Jin Yoo">
+    <div>
+      <h1>Jin Yoo</h1>
+      <p>I am an incoming M.S. student at the UVR Lab, KAIST. My research interests include spatial intelligence, multimodal reasoning, and agentic AI, with applications in extended reality (XR).</p>
+      <p><a href="https://github.com/jyoovision">GitHub</a></p>
+    </div>
   </main>
 </body>
 </html>
